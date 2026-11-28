@@ -29,3 +29,7 @@ Estudando agora: ![React](https://img.shields.io/badge/React-20232A?style=flat&l
 - React: componentes, props, state e hooks
 - Estilização com styled-components
 - APIs com Node.js, Express e Sequelize
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-massami-4410822a9/)
