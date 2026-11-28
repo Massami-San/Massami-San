@@ -21,7 +21,7 @@ Estudando agora: ![React](https://img.shields.io/badge/React-20232A?style=flat&l
 | 🍔 [burger](https://github.com/Massami-San/burger) | Cardápio digital com busca sem acentos, combos e sacola | [abrir](https://massami-san.github.io/burger/) |
 | 🗄️ [burger-api](https://github.com/Massami-San/burger-api) | API da hamburgueria: cadastro, login e produtos (Node, Express, Sequelize, PostgreSQL) | — |
 | 🧮 [calculadora](https://github.com/Massami-San/calculadora) | Calculadora web | [abrir](https://massami-san.github.io/calculadora/) |
-| 💱 [conversor-de-moedas](https://github.com/Massami-san/conversor-de-moedas) | Conversor entre 7 moedas, incluindo bitcoin | [abrir](https://massami-san.github.io/conversor-de-moedas/) |
+| 💱 [conversor-de-moedas](https://github.com/Massami-San/conversor-de-moedas) | Conversor entre 7 moedas, incluindo bitcoin | [abrir](https://massami-san.github.io/conversor-de-moedas/) |
 | 🎲 [sorteador](https://github.com/Massami-San/sorteador) | Sorteia números dentro de um intervalo | [abrir](https://massami-san.github.io/sorteador/) |
 
 ## 📚 O que estou estudando
