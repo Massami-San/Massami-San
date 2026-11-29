@@ -1,6 +1,6 @@
 # Olá, eu sou o Gabriel Massami 👋
 
-Desenvolvedor front-end em formação, de Guarulhos-SP. Estudo JavaScript todos os dias e agora estou aprendendo **React**.
+Desenvolvedor front-end em formação, de Guarulhos-SP. Estudo JavaScript todos os dias e agora estou aprendendo **React**, **Next.js** e **TypeScript**.
 
 ## 🛠️ Tecnologias
 
@@ -12,9 +12,24 @@ Desenvolvedor front-end em formação, de Guarulhos-SP. Estudo JavaScript todos 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-Estudando agora: ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![styled-components](https://img.shields.io/badge/styled--components-DB7093?style=flat&logo=styledcomponents&logoColor=white)
+Estudando agora: ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white) ![styled-components](https://img.shields.io/badge/styled--components-DB7093?style=flat&logo=styledcomponents&logoColor=white)
 
-## 🚀 Projetos
+## ⭐ Projeto em destaque: Fathures
+
+<a href="https://github.com/Massami-San/fathures">
+  <img src="https://raw.githubusercontent.com/Massami-San/fathures/main/docs/screenshots/visao-geral.jpg" alt="Visão geral do Fathures: saldo geral, receitas e despesas do mês, contas, maiores gastos e metas" width="720">
+</a>
+
+Controle financeiro pessoal com dashboard: contas, lançamentos, relatórios e metas, com versão para celular.
+
+- **Front end:** Next.js, React, TypeScript e Tailwind CSS
+- **Back end:** Node.js (Fastify), Prisma e PostgreSQL no Docker
+- **LGPD e acessibilidade:** baixar e apagar os próprios dados, política de cookies e uso completo pelo teclado
+- Roda com dois comandos: `npm run setup` e `npm run dev`
+
+👉 [Ver o código e o passo a passo](https://github.com/Massami-San/fathures)
+
+## 🚀 Outros projetos
 
 | Projeto | O que é | Demo |
 | --- | --- | --- |
@@ -27,8 +42,11 @@ Estudando agora: ![React](https://img.shields.io/badge/React-20232A?style=flat&l
 ## 📚 O que estou estudando
 
 - React: componentes, props, state e hooks
-- Estilização com styled-components
-- APIs com Node.js, Express e Sequelize
+- Next.js: App Router, Server Components e Server Actions
+- TypeScript no front end e no back end
+- Estilização com Tailwind CSS e styled-components
+- APIs com Node.js, Express, Fastify e Prisma
+- LGPD e acessibilidade (WCAG) em aplicações web
 
 ## 📫 Contato
 
